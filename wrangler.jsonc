@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "diwakar-marketing",
+  "name": "travel-agency",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./"
