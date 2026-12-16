@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Travel Agency — itineraries, flights and stays</title>
+<meta name="description" content="A travel agency that plans routes around the days you have: itineraries, flights, stays, transfers, guides and visa paperwork, with one number that answers while you travel.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230a0a0a'/%3E%3Ctext x='16' y='22' font-family='Arial,Helvetica,sans-serif' font-size='13' font-weight='700' fill='%23ffffff' text-anchor='middle'%3Eta%3C/text%3E%3C/svg%3E">
+<script>
+  /* Set the theme before first paint so the page never flashes the wrong one. */
+  (function () {
+    try {
+      var saved = localStorage.getItem('theme');
+      var dark = saved ? saved === 'dark'
+                       : window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    } catch (e) {
+      document.documentElement.setAttribute('data-theme', 'light');
+    }
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" id="top" data-header>
+  <div class="wrap header-bar">
+
+    <a class="brand" href="#top" aria-label="Travel Agency, back to top">
+      <span class="brand-mark" aria-hidden="true">ta</span>
+      <span class="brand-name">Travel<span class="brand-thin"> Agency</span></span>
+    </a>
+
+    <div class="header-actions">
+      <button class="icon-button" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark theme">
+        <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.1"/><path d="M12 2.7v2.3M12 19v2.3M2.7 12H5M19 12h2.3M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4 17 7M7 17l-1.6 1.6"/></svg>
+        <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 14.6A8.6 8.6 0 0 1 9.4 3.6a8.6 8.6 0 1 0 11 11Z"/></svg>
+      </button>
+
+      <button class="icon-button menu-button" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 7h17M3.5 12h17M3.5 17h17"/></svg>
+        <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="#trips">Trips</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li class="nav-cta"><a class="btn btn-solid btn-sm" href="mailto:djdiwakar07@gmail.com?subject=Trip%20enquiry">Plan a trip</a></li>
+      </ul>
+    </nav>
+
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Travel agency</p>
+        <h1>Trips planned around the days you actually have.</h1>
+        <p class="lede">We build the route, book the flights and stays, sort the visa file and stay reachable while you travel. No coach full of strangers, no day that exists only to fill the itinerary.</p>
+        <div class="hero-actions">
+          <a class="btn btn-solid" href="mailto:djdiwakar07@gmail.com?subject=Trip%20enquiry">
+            Plan a trip
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13.5 6.5 19 12l-5.5 5.5"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#trips">See trips</a>
+        </div>
+        <p class="hero-note">Two draft itineraries within three working days. No booking before you approve.</p>
+      </div>
+
+      <aside class="hero-panel" aria-label="What we handle">
+        <p class="panel-title">What we handle</p>
+        <ul class="panel-list">
+          <li>
+            <span class="panel-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3 10.4 13.6M21 3l-6.6 18-4-7.4L3 9.6Z"/></svg></span>
+            <span class="panel-text"><strong>Flights</strong><span>Fares compared across airlines, with the rules explained before you pay.</span></span>
+          </li>
+          <li>
+            <span class="panel-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.4 18.6V8.2M3.4 12.8h12.2a4.4 4.4 0 0 1 4.4 4.4v1.4M6.8 12.8V9.4h5.6v3.4"/></svg></span>
+            <span class="panel-text"><strong>Stays</strong><span>Hotels and homestays we have stayed in ourselves, not just listed.</span></span>
+          </li>
+          <li>
+            <span class="panel-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3.4" width="14" height="17.2" rx="2"/><circle cx="12" cy="10" r="2.6"/><path d="M8.6 16.4h6.8"/></svg></span>
+            <span class="panel-text"><strong>Visas and documents</strong><span>Checklists, appointments and forms, so nothing is missing at the counter.</span></span>
+          </li>
+        </ul>
+        <p class="panel-foot">Transfers, guides and a number that answers while you are away are included in every plan.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" id="trips">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Trips</p>
+        <h2>Six routes we run often, and any route you bring</h2>
+        <p>These are starting points, not packages. Every one of them gets rebuilt around your dates, your pace and who is travelling.</p>
+      </div>
+
+      <div class="card-grid">
+        <article class="card">
+          <h3>Ladakh</h3>
+          <p>Leh, Nubra and Pangong, with the acclimatisation days kept in. Altitude is the part most itineraries get wrong.</p>
+          <p class="card-meta">7 nights &middot; June to September</p>
+        </article>
+
+        <article class="card">
+          <h3>Kerala</h3>
+          <p>Kochi, Munnar and an Alleppey houseboat, joined by road rather than by overnight trains.</p>
+          <p class="card-meta">6 nights &middot; October to March</p>
+        </article>
+
+        <article class="card">
+          <h3>Meghalaya</h3>
+          <p>Shillong, Cherrapunji and the Dawki river, with the long drives split across two days.</p>
+          <p class="card-meta">5 nights &middot; October to April</p>
+        </article>
+
+        <article class="card">
+          <h3>Rajasthan</h3>
+          <p>Jaipur, Jodhpur and Udaipur, plus one night in a haveli that is not on the usual circuit.</p>
+          <p class="card-meta">8 nights &middot; November to February</p>
+        </article>
+
+        <article class="card">
+          <h3>Vietnam</h3>
+          <p>Hanoi, Ha Long and Hoi An, with the internal flight booked early enough to keep the fare down.</p>
+          <p class="card-meta">9 nights &middot; November to April</p>
+        </article>
+
+        <article class="card card-quiet">
+          <h3>Something else</h3>
+          <p>Bring a country and a month. We will tell you honestly whether it works in the days you have.</p>
+          <p class="card-meta">Any destination</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Services</p>
+        <h2>Everything between the idea and the airport</h2>
+        <p>Book the whole trip or only the parts you do not want to handle. The fee is one line, shown before anything is booked.</p>
+      </div>
+
+      <div class="card-grid">
+        <article class="card">
+          <span class="card-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+          <h3>Itinerary planning</h3>
+          <p>Routes built around flight timings, driving time and rest, not around a template that assumes you never tire.</p>
+        </article>
+
+        <article class="card">
+          <span class="card-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3 10.4 13.6M21 3l-6.6 18-4-7.4L3 9.6Z"/></svg></span>
+          <h3>Flights and stays</h3>
+          <p>Booked in your name from the first ticket. Fare rules, baggage and cancellation terms in writing before you pay.</p>
+        </article>
+
+        <article class="card">
+          <span class="card-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3.4" width="14" height="17.2" rx="2"/><circle cx="12" cy="10" r="2.6"/><path d="M8.6 16.4h6.8"/></svg></span>
+          <h3>Visas and documents</h3>
+          <p>Checklists, appointment slots and form filling for the countries we cover. You still attend; we make sure nothing is missing.</p>
+        </article>
+
+        <article class="card">
+          <span class="card-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16.4v-3.6l1.9-4.3a2 2 0 0 1 1.8-1.2h8.6a2 2 0 0 1 1.8 1.2L20 12.8v3.6"/><path d="M4 12.8h16"/><circle cx="7.4" cy="16.6" r="1.5"/><circle cx="16.6" cy="16.6" r="1.5"/></svg></span>
+          <h3>Transfers and guides</h3>
+          <p>Airport pickups, drivers who know the road, and local guides booked only for the days you want one.</p>
+        </article>
+
+        <article class="card">
+          <span class="card-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9.2" cy="8.6" r="3.2"/><path d="M3.6 19.4a5.7 5.7 0 0 1 11.2 0"/><path d="M16.4 5.9a3.2 3.2 0 0 1 0 5.4M17.6 14.6a5.7 5.7 0 0 1 2.9 4.8"/></svg></span>
+          <h3>Group and family trips</h3>
+          <p>Eight to twenty people, one bill, one point of contact, and rooms allocated before you land.</p>
+        </article>
+
+        <article class="card">
+          <span class="card-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5.4" width="16" height="15.2" rx="2"/><path d="M4 10h16M8.4 3.4v4M15.6 3.4v4"/></svg></span>
+          <h3>Corporate offsites</h3>
+          <p>Offsites and incentive trips with invoices, GST details and a single schedule the whole office can read.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Process</p>
+        <h2>Four steps, and nothing is booked before step three</h2>
+        <p>Most trips are planned in a week. Peak-season dates and visas need longer, and we will say so on the first call.</p>
+      </div>
+
+      <ol class="steps">
+        <li class="step">
+          <span class="step-num">01</span>
+          <h3>Tell us the dates</h3>
+          <p>Where you want to go, when, who is travelling and a rough budget per person. Ten minutes on a call is enough.</p>
+        </li>
+        <li class="step">
+          <span class="step-num">02</span>
+          <h3>Two drafts</h3>
+          <p>Two itineraries with different pacing and price, and the trade-offs written out plainly. No sales call to unlock them.</p>
+        </li>
+        <li class="step">
+          <span class="step-num">03</span>
+          <h3>You approve and pay</h3>
+          <p>Bookings open only after you choose. Tickets, hotels and insurance are issued in your name.</p>
+        </li>
+        <li class="step">
+          <span class="step-num">04</span>
+          <h3>We stay reachable</h3>
+          <p>All documents in one folder, and a number that answers while you are travelling, including weekends.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="about">
+    <div class="wrap why-grid">
+      <div class="why-copy">
+        <p class="eyebrow">About</p>
+        <h2>A small agency, with the drivers on speed dial</h2>
+        <p>We plan a limited number of trips each month so that the person who designs the route is the person you can call from the airport. Most of our work comes from people who travelled with us before.</p>
+        <a class="link-arrow" href="#contact">Ask about a route
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13.5 6.5 19 12l-5.5 5.5"/></svg>
+        </a>
+      </div>
+
+      <ul class="why-list">
+        <li>
+          <svg class="icon check" viewBox="0 0 24 24" aria-hidden="true"><path d="m4.6 12.4 4.6 4.6L19.4 6.6"/></svg>
+          <div><strong>No hidden charges</strong><p>The service fee is one line on the quote, shown before anything is booked.</p></div>
+        </li>
+        <li>
+          <svg class="icon check" viewBox="0 0 24 24" aria-hidden="true"><path d="m4.6 12.4 4.6 4.6L19.4 6.6"/></svg>
+          <div><strong>Small groups</strong><p>Fixed departures are capped at twelve, so the guide can actually answer questions.</p></div>
+        </li>
+        <li>
+          <svg class="icon check" viewBox="0 0 24 24" aria-hidden="true"><path d="m4.6 12.4 4.6 4.6L19.4 6.6"/></svg>
+          <div><strong>Local guides</strong><p>Paid directly and briefed on the route beforehand, not hired at the gate on the day.</p></div>
+        </li>
+        <li>
+          <svg class="icon check" viewBox="0 0 24 24" aria-hidden="true"><path d="m4.6 12.4 4.6 4.6L19.4 6.6"/></svg>
+          <div><strong>Someone answers</strong><p>One number for the whole trip, including weekends and the day you fly back.</p></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="contact-panel">
+        <div class="contact-copy">
+          <p class="eyebrow">Contact</p>
+          <h2>Tell us the dates</h2>
+          <p>Send the destination, the month and how many are travelling. You will get two draft itineraries and a price for each within three working days.</p>
+        </div>
+        <div class="contact-actions">
+          <a class="btn btn-solid" href="mailto:djdiwakar07@gmail.com?subject=Trip%20enquiry">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.8 7.2 8.2 5.8 8.2-5.8"/></svg>
+            Email us
+          </a>
+          <a class="contact-mail" href="mailto:djdiwakar07@gmail.com">djdiwakar07@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-bar">
+    <p>&copy; 2026 Travel Agency</p>
+    <p>Itineraries, flights, stays and visas. <a href="#top">Back to top</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
